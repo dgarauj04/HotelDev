@@ -63,10 +63,10 @@ export default function Footer() {
               Siga-nos
             </h4>
             <div className="flex space-x-4">
-              <a href="#" target="_blank" className="text-sm font-light hover:text-accent-gold transition-colors duration-300">
+              <a href="https://instagram.com/dgaraujoo_" target="_blank" className="text-sm font-light hover:text-accent-gold transition-colors duration-300">
                 Instagram
               </a>
-              <a href="#" target="_blank" className="text-sm font-light hover:text-accent-gold transition-colors duration-300">
+              <a href="https://linkedin.com/in/douglas-araujo-dgprogdev" target="_blank" className="text-sm font-light hover:text-accent-gold transition-colors duration-300">
                 Linkedin
               </a>
               <a href="https://github.com/dgarauj04" target="_blank" className="text-sm font-light hover:text-accent-gold transition-colors duration-300">
